@@ -1,0 +1,14 @@
+{
+    "manifest_version": 3,
+    "name": "Website Last Modified",
+    "version": "1.0",
+    "description": "Show when last time website was modified from context menu.",
+    "permissions": ["scripting", "tabs", "contextMenus"],
+    "host_permissions": ["<all_urls>"],
+    "background": {
+    "service_worker": "background.js"
+    },
+    "icons": {
+      "64": "icon.png"
+    }
+}
